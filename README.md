@@ -1,4 +1,4 @@
-# Sentinel Fleet MCP
+# Sentinel Fleet
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,174 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Sentinel Fleet MCP is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://sentinelfleet.tech/
+Sentinel Fleet (Sentinel Fleet Technologies) provides agentic guardrails and post-quantum compliance for AI agents and Web3 teams: deterministic transaction lifecycle controls mapped to Blockchain Security Standards Council (BSSC) safeguards, key and post-quantum cryptography readiness aligned with NIST FIPS 203/204/205 and IR 8547, and permission isolation for autonomous agents mapped to the OWASP Agentic Top 10 and AISVS. It operates a read-only MCP gateway with x402 USDC per-call settlement on Base, alongside fixed-scope PQC audits with CycloneDX CBOM output, a PQC edge deployment, and the Otari Shield runtime guardrail subscription.
+
+**Areas:** Company · MCP · Security · Post-Quantum Cryptography · AI Agents · Web3 · Blockchain · Compliance · x402
+
+## Sentinel Fleet on APIs.io
+
+Everything profiled for Sentinel Fleet is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/sentinelfleet-tech/](https://apis.io/providers/sentinelfleet-tech/)** — or go straight to one of the APIs or properties below.
+
+### APIs (15)
+
+- [Sentinel Fleet Guardian API](https://apis.io/apis/sentinelfleet-tech/sentinelfleet-tech-guardian-api/) — The Guardian API from Sentinel Fleet, for guardian.
+- [Sentinel Fleet MCP API](https://apis.io/apis/sentinelfleet-tech/sentinelfleet-tech-mcp-api/) — The Mcp API from Sentinel Fleet, for mcp.
+- [Sentinel Fleet Messages API](https://apis.io/apis/sentinelfleet-tech/sentinelfleet-tech-messages-api/) — The Messages API from Sentinel Fleet, for messages.
+- [Sentinel Fleet Health API](https://apis.io/apis/sentinelfleet-tech/sentinelfleet-tech-sentinel-fleet-technologies-universal-multi-model-mcp-x402-gateway-health-api/) — The Health API from Sentinel Fleet, for health.
+- [Sentinel Fleet Llms.txt API](https://apis.io/apis/sentinelfleet-tech/sentinelfleet-tech-sentinel-fleet-technologies-universal-multi-model-mcp-x402-gateway-llms-txt-api/) — The Llms.txt API from Sentinel Fleet, for llms.txt.
+- [Sentinel Fleet .well Known API](https://apis.io/apis/sentinelfleet-tech/sentinelfleet-tech-sentinel-fleet-technologies-universal-multi-model-mcp-x402-gateway-well-known-api/) — The .well Known API from Sentinel Fleet, for .well known.
+- [Sentinel Fleet Health API](https://apis.io/apis/sentinelfleet-tech/sentinelfleet-tech-sentinel-guardian-read-only-health-api/) — The Health API from Sentinel Fleet, for health.
+- [Sentinel Fleet Llms.txt API](https://apis.io/apis/sentinelfleet-tech/sentinelfleet-tech-sentinel-guardian-read-only-llms-txt-api/) — The Llms.txt API from Sentinel Fleet, for llms.txt.
+- [Sentinel Fleet .well Known API](https://apis.io/apis/sentinelfleet-tech/sentinelfleet-tech-sentinel-guardian-read-only-well-known-api/) — The .well Known API from Sentinel Fleet, for .well known.
+- [Sentinel Fleet Health API](https://apis.io/apis/sentinelfleet-tech/sentinelfleet-tech-sentinel-solana-guard-read-only-health-api/) — The Health API from Sentinel Fleet, for health.
+- [Sentinel Fleet Llms.txt API](https://apis.io/apis/sentinelfleet-tech/sentinelfleet-tech-sentinel-solana-guard-read-only-llms-txt-api/) — The Llms.txt API from Sentinel Fleet, for llms.txt.
+- [Sentinel Fleet .well Known API](https://apis.io/apis/sentinelfleet-tech/sentinelfleet-tech-sentinel-solana-guard-read-only-well-known-api/) — The .well Known API from Sentinel Fleet, for .well known.
+- [Sentinel Fleet Solana API](https://apis.io/apis/sentinelfleet-tech/sentinelfleet-tech-solana-api/) — The Solana API from Sentinel Fleet, for solana.
+- [Sentinel Fleet Sse API](https://apis.io/apis/sentinelfleet-tech/sentinelfleet-tech-sse-api/) — The Sse API from Sentinel Fleet, for sse.
+- [Sentinel Fleet Tools API](https://apis.io/apis/sentinelfleet-tech/sentinelfleet-tech-tools-api/) — The Tools API from Sentinel Fleet, for tools.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Sentinel Fleet Agentic Access](https://apis.io/agentic-access/sentinelfleet-tech/sentinelfleet-tech-agentic-access/)
+
+#### JSON Schema (14)
+
+The data models the API reads and writes.
+
+- [AnomalyScanRequest](https://apis.io/schemas/sentinelfleet-tech/sentinelfleet-tech-anomaly-scan-request/)
+- [DexBurstRequest](https://apis.io/schemas/sentinelfleet-tech/sentinelfleet-tech-dex-burst-request/)
+- [ForensicRiskRequest](https://apis.io/schemas/sentinelfleet-tech/sentinelfleet-tech-forensic-risk-request/)
+- [InvariantScanRequest](https://apis.io/schemas/sentinelfleet-tech/sentinelfleet-tech-invariant-scan-request/)
+- [MintAuthorityCheckRequest](https://apis.io/schemas/sentinelfleet-tech/sentinelfleet-tech-mint-authority-check-request/)
+- [OracleDivergenceRequest](https://apis.io/schemas/sentinelfleet-tech/sentinelfleet-tech-oracle-divergence-request/)
+- [PauseCalldataRequest](https://apis.io/schemas/sentinelfleet-tech/sentinelfleet-tech-pause-calldata-request/)
+- [PauseSignalRequest](https://apis.io/schemas/sentinelfleet-tech/sentinelfleet-tech-pause-signal-request/)
+- [PoolLiquidityDivergenceRequest](https://apis.io/schemas/sentinelfleet-tech/sentinelfleet-tech-pool-liquidity-divergence-request/)
+- [ProgramUpgradeAuditRequest](https://apis.io/schemas/sentinelfleet-tech/sentinelfleet-tech-program-upgrade-audit-request/)
+- [SimulateImpactRequest](https://apis.io/schemas/sentinelfleet-tech/sentinelfleet-tech-simulate-impact-request/)
+- [Token2022ExtensionScanRequest](https://apis.io/schemas/sentinelfleet-tech/sentinelfleet-tech-token2022-extension-scan-request/)
+- [TopHoldersConcentrationRequest](https://apis.io/schemas/sentinelfleet-tech/sentinelfleet-tech-top-holders-concentration-request/)
+- [TxPreflightSimulationRequest](https://apis.io/schemas/sentinelfleet-tech/sentinelfleet-tech-tx-preflight-simulation-request/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Sentinelfleet Tech Context](https://apis.io/jsonld/sentinelfleet-tech/sentinelfleet-tech-context/)
+
+#### Overlays (3)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Sentinel Fleet Gateway Overlay](https://apis.io/overlays/sentinelfleet-tech/sentinelfleet-tech-gateway-overlay/)
+- [Sentinel Fleet Guardian Overlay](https://apis.io/overlays/sentinelfleet-tech/sentinelfleet-tech-guardian-overlay/)
+- [Sentinel Fleet Solana Guard Overlay](https://apis.io/overlays/sentinelfleet-tech/sentinelfleet-tech-solana-guard-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Sentinel Fleet API Rules](https://apis.io/rules/sentinelfleet-tech/sentinelfleet-tech-rules/)
+
+#### Security (3)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Sentinel Fleet Authentication](https://apis.io/security/sentinelfleet-tech/sentinelfleet-tech-authentication/)
+- [Sentinel Fleet Domain Security](https://apis.io/security/sentinelfleet-tech/sentinelfleet-tech-domain-security/)
+- [Sentinel Fleet Vulnerability Disclosure](https://apis.io/security/sentinelfleet-tech/sentinelfleet-tech-vulnerability-disclosure/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Sentinel Fleet Plans Pricing](https://apis.io/plans/sentinelfleet-tech/sentinelfleet-tech-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Sentinel Fleet Rate Limits](https://apis.io/rate-limits/sentinelfleet-tech/sentinelfleet-tech-rate-limits/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://sentinelfleet.tech/)
+- [Pricing](https://sentinelfleet.tech/#pricing)
+- [Security](https://sentinelfleet.tech/trust)
+- [Trust centre](https://sentinelfleet.tech/trust)
+- [Terms of service](https://sentinelfleet.tech/trust#tos)
+- [Privacy policy](https://sentinelfleet.tech/trust#privacy)
+
+## API Evangelist rating
+
+**Kin Score 56.0** — strong · rubric 0.42.1 · scored 2026-12-30
+
+| Facet | Score |
+|---|---|
+| Discoverability | 80.0 |
+| Contract quality | 59.4 |
+| Contract governance | 79.1 |
+| Operational transparency | 35.2 |
+| Developer ergonomics | 24.9 |
+| Access clarity | 54.9 |
+
+**Agent readiness 37.0** — agent-ready
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | verified |
+| OpenAPI Examples | partial |
+| Rate Limit Signal | documented (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | documented (partial credit) |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | flavored (partial credit) |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | — |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+
+**Regulatory alignment 35.6** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/sentinelfleet-tech/](https://apis.io/providers/sentinelfleet-tech/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Sentinel Fleet: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/sentinelfleet-tech/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
